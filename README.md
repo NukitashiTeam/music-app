@@ -2,17 +2,19 @@
 ## Giới thiệu
 
 Đây là repository lưu trữ tài liệu và tài nguyên liên quan đến dự án Ứng dụng Nghe Nhạc Theo Tâm Trạng.
-Mục tiêu của dự án là xây dựng một ứng dụng giúp người dùng tìm và nghe nhạc phù hợp với tâm trạng của họ – nhanh chóng – dễ dàng – cá nhân hóa.
+Mục tiêu của dự án là xây dựng một ứng dụng giúp người dùng chọn và nghe nhạc phù hợp với cảm xúc hoặc tâm trạng hiện tại, nhanh chóng và dễ dàng.
 
-Ứng dụng này hướng đến việc kết hợp AI, phân tích cảm xúc và thư viện nhạc đa dạng để đề xuất nhạc phù hợp cho từng mood: vui vẻ, buồn, tập trung, thư giãn, …
+## Ứng dụng cho phép:
 
-## Nội dung repo
+* Chọn mood hiện tại như vui vẻ, buồn, tập trung, thư giãn.
 
-Lưu trữ các tài liệu nghiên cứu về nhạc, tâm trạng và hành vi người dùng.
+* Tìm và phát playlist nhạc tương ứng với mood đã chọn.
 
-Lưu trữ draft, notes, sơ đồ thiết kế, wireframe trong quá trình phát triển ứng dụng.
+* Gợi ý nhạc mới dựa trên thói quen nghe của người dùng.
 
-Là nền tảng để tổ chức và dẫn link sang Wiki, nơi trình bày chi tiết hơn về dự án.
+* Lưu playlist yêu thích để nghe lại bất cứ lúc nào.
+
+Mục tiêu là giúp người dùng có trải nghiệm nghe nhạc phù hợp với cảm xúc, nâng cao tâm trạng hoặc tập trung hơn khi cần.
 
 ## Wiki
 
