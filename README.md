@@ -17,4 +17,4 @@ Là nền tảng để tổ chức và dẫn link sang Wiki, nơi trình bày ch
 Wiki
 
 Chi tiết về dự án (tổng quan, khảo sát thị trường, so sánh giải pháp, thiết kế hệ thống, roadmap, …) được trình bày trong Wiki:
-👉 Xem Wiki của dự án
+👉 [Wiki GitHub]([https://github.com](https://github.com/NukitashiTeam/music-app/wiki))
