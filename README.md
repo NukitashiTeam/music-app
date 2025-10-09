@@ -1,4 +1,4 @@
-# 🎵 Mood Music Docs
+# 🎵 MoodyBlue Docs
 ## Giới thiệu
 
 Đây là repository lưu trữ tài liệu và tài nguyên liên quan đến dự án Ứng dụng Nghe Nhạc Theo Tâm Trạng.
